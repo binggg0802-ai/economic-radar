@@ -2,9 +2,9 @@
   "series": {
     "tw_taiex": {
       "consecutive_failures": 0,
-      "last_run_at": "2026-12-05T16:26:01+08:00",
-      "last_result": "ok",
-      "last_reason": "下一個交易日 2026-12-07 尚未收盤，2026-12-04 即為最新收盤",
+      "last_run_at": "2026-12-06T16:23:40+08:00",
+      "last_result": "skipped",
+      "last_reason": "無新的交易日收盤待取得（下一個交易日 2026-12-07 尚未收盤，2026-12-04 即為最新收盤）",
       "source_health": {
         "FMTQIK": {
           "name": "FMTQIK",
@@ -58,6 +58,26 @@
     }
   },
   "recent_runs": [
+    {
+      "at": "2026-12-06T16:23:40+08:00",
+      "series": "tw_taiex",
+      "trigger": "schedule",
+      "fault": null,
+      "result": "skipped",
+      "reason": "無新的交易日收盤待取得（下一個交易日 2026-12-07 尚未收盤，2026-12-04 即為最新收盤）",
+      "before": {
+        "period": "2026-12-04",
+        "value": 40963.46,
+        "status": "ok",
+        "data_version": 17
+      },
+      "after": {
+        "period": "2026-12-04",
+        "value": 40963.46,
+        "status": "ok",
+        "data_version": 17
+      }
+    },
     {
       "at": "2026-12-05T16:26:01+08:00",
       "series": "tw_taiex",
@@ -1037,27 +1057,7 @@
         "status": "pending",
         "data_version": 11
       }
-    },
-    {
-      "at": "2026-11-27T09:16:14+08:00",
-      "series": "tw_taiex",
-      "trigger": "schedule",
-      "fault": null,
-      "result": "skipped",
-      "reason": "無新的交易日收盤待取得（下一個交易日 2026-11-27 尚未收盤，2026-11-26 即為最新收盤）",
-      "before": {
-        "period": "2026-11-26",
-        "value": 39151.81,
-        "status": "ok",
-        "data_version": 11
-      },
-      "after": {
-        "period": "2026-11-26",
-        "value": 39151.81,
-        "status": "ok",
-        "data_version": 11
-      }
     }
   ],
-  "generated_at": "2026-12-05T16:26:03+08:00"
+  "generated_at": "2026-12-06T16:23:40+08:00"
 }
