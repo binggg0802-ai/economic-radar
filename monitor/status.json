@@ -2,7 +2,7 @@
   "series": {
     "tw_taiex": {
       "consecutive_failures": 0,
-      "last_run_at": "2026-12-12T12:04:47+08:00",
+      "last_run_at": "2026-12-12T16:55:35+08:00",
       "last_result": "skipped",
       "last_reason": "無新的交易日收盤待取得（下一個交易日 2026-12-14 尚未收盤，2026-12-11 即為最新收盤）",
       "source_health": {
@@ -58,6 +58,26 @@
     }
   },
   "recent_runs": [
+    {
+      "at": "2026-12-12T16:55:35+08:00",
+      "series": "tw_taiex",
+      "trigger": "schedule",
+      "fault": null,
+      "result": "skipped",
+      "reason": "無新的交易日收盤待取得（下一個交易日 2026-12-14 尚未收盤，2026-12-11 即為最新收盤）",
+      "before": {
+        "period": "2026-12-11",
+        "value": 36814.39,
+        "status": "ok",
+        "data_version": 22
+      },
+      "after": {
+        "period": "2026-12-11",
+        "value": 36814.39,
+        "status": "ok",
+        "data_version": 22
+      }
+    },
     {
       "at": "2026-12-12T12:04:47+08:00",
       "series": "tw_taiex",
@@ -1037,27 +1057,7 @@
         "status": "pending",
         "data_version": 16
       }
-    },
-    {
-      "at": "2026-12-04T10:14:31+08:00",
-      "series": "tw_taiex",
-      "trigger": "schedule",
-      "fault": null,
-      "result": "skipped",
-      "reason": "無新的交易日收盤待取得（下一個交易日 2026-12-04 尚未收盤，2026-12-03 即為最新收盤）",
-      "before": {
-        "period": "2026-12-03",
-        "value": 42043.09,
-        "status": "ok",
-        "data_version": 16
-      },
-      "after": {
-        "period": "2026-12-03",
-        "value": 42043.09,
-        "status": "ok",
-        "data_version": 16
-      }
     }
   ],
-  "generated_at": "2026-12-12T12:04:47+08:00"
+  "generated_at": "2026-12-12T16:55:35+08:00"
 }
