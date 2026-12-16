@@ -39,7 +39,7 @@
     "status": "待確認",
     "note": "政府資料開放平臺將此資料集（每日市場成交資訊，data.gov.tw/datasets/11672）標示為政府資料開放授權條款第 1 版、免費；但證交所網站使用條款與交易資訊使用管理辦法是否另有限制，尚待證交所書面確認。"
   },
-  "last_attempt_at": "2026-12-16T19:40:36+08:00",
+  "last_attempt_at": "2026-12-17T01:04:02+08:00",
   "value": 36102.06,
   "period": "2026-12-15",
   "change": -926.11,
@@ -55,12 +55,12 @@
   "valid_until": "2026-12-17T09:00:00+08:00",
   "freshness_rule": "暫定：下一交易日 09:00（開盤前）。依實測首次取得時間調整。",
   "first_seen_at": "2026-12-16T10:13:28+08:00",
-  "fetched_at": "2026-12-16T19:40:36+08:00",
-  "last_success_at": "2026-12-16T19:40:36+08:00",
+  "fetched_at": "2026-12-17T01:04:02+08:00",
+  "last_success_at": "2026-12-17T01:04:02+08:00",
   "data_version": 24,
   "verification": {
     "status": "verified",
-    "checked_at": "2026-12-16T19:40:36+08:00",
+    "checked_at": "2026-12-17T01:04:02+08:00",
     "checks_passed": 8
   },
   "validation": {
@@ -74,7 +74,7 @@
       {
         "id": "not_future",
         "ok": true,
-        "detail": "最新資料日 2026-12-15，台北今日 2026-12-16"
+        "detail": "最新資料日 2026-12-15，台北今日 2026-12-17"
       },
       {
         "id": "range",
@@ -115,7 +115,7 @@
       "http_status": 200,
       "bytes": 1514,
       "sha256": "2eba7dc93ec45e0d5d8f6754945f925afdad88ac88834238efa67e9c45de17b7",
-      "fetched_at": "2026-12-16T19:40:36+08:00",
+      "fetched_at": "2026-12-17T01:04:02+08:00",
       "attempt": 1,
       "path": "raw/tw_taiex/2026-12-16/101328-FMTQIK.json",
       "deduplicated": true,
@@ -127,7 +127,7 @@
       "http_status": 200,
       "bytes": 47069,
       "sha256": "3863b8bdda3177129648476bfbb912783fe354995c749b3929c83c3e8c902805",
-      "fetched_at": "2026-12-16T19:40:38+08:00",
+      "fetched_at": "2026-12-17T01:04:03+08:00",
       "attempt": 1,
       "path": "raw/tw_taiex/2026-12-16/101328-MI_INDEX.json",
       "deduplicated": true,
@@ -139,7 +139,7 @@
       "http_status": 200,
       "bytes": 4538,
       "sha256": "df6e0f8fac14030c1cd2d7fd49ee915f9365d49b9d833c588d121567d49c0281",
-      "fetched_at": "2026-12-16T19:40:38+08:00",
+      "fetched_at": "2026-12-17T01:04:03+08:00",
       "attempt": 1,
       "path": "raw/tw_taiex/2026-11-16/074903-holidaySchedule.json",
       "deduplicated": true,
