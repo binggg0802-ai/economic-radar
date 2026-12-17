@@ -39,28 +39,28 @@
     "status": "待確認",
     "note": "政府資料開放平臺將此資料集（每日市場成交資訊，data.gov.tw/datasets/11672）標示為政府資料開放授權條款第 1 版、免費；但證交所網站使用條款與交易資訊使用管理辦法是否另有限制，尚待證交所書面確認。"
   },
-  "last_attempt_at": "2026-12-17T04:13:59+08:00",
-  "value": 36102.06,
-  "period": "2026-12-15",
-  "change": -926.11,
-  "change_pct": -2.5,
-  "prev_period": "2026-12-14",
-  "prev_value": 37028.17,
-  "status": "pending",
-  "status_label": "尚未公布",
-  "status_reason": "2026-12-16 已收盤，官方尚未公布收盤資料（最晚應於 2026-12-17 09:00 前取得）；目前顯示 2026-12-15 的收盤",
-  "is_latest": false,
+  "last_attempt_at": "2026-12-17T11:12:45+08:00",
+  "value": 36866.52,
+  "period": "2026-12-16",
+  "change": 764.46,
+  "change_pct": 2.12,
+  "prev_period": "2026-12-15",
+  "prev_value": 36102.06,
+  "status": "ok",
+  "status_label": "已更新",
+  "status_reason": "下一個交易日 2026-12-17 尚未收盤，2026-12-16 即為最新收盤",
+  "is_latest": true,
   "expected_period": "2026-12-16",
-  "next_due_period": "2026-12-16",
-  "valid_until": "2026-12-17T09:00:00+08:00",
+  "next_due_period": "2026-12-17",
+  "valid_until": "2026-12-18T09:00:00+08:00",
   "freshness_rule": "暫定：下一交易日 09:00（開盤前）。依實測首次取得時間調整。",
-  "first_seen_at": "2026-12-16T10:13:28+08:00",
-  "fetched_at": "2026-12-17T04:13:59+08:00",
-  "last_success_at": "2026-12-17T04:13:59+08:00",
-  "data_version": 24,
+  "first_seen_at": "2026-12-17T11:12:45+08:00",
+  "fetched_at": "2026-12-17T11:12:45+08:00",
+  "last_success_at": "2026-12-17T11:12:45+08:00",
+  "data_version": 25,
   "verification": {
     "status": "verified",
-    "checked_at": "2026-12-17T04:13:59+08:00",
+    "checked_at": "2026-12-17T11:12:45+08:00",
     "checks_passed": 8
   },
   "validation": {
@@ -69,17 +69,17 @@
       {
         "id": "rows_present",
         "ok": true,
-        "detail": "取得 11 筆"
+        "detail": "取得 12 筆"
       },
       {
         "id": "not_future",
         "ok": true,
-        "detail": "最新資料日 2026-12-15，台北今日 2026-12-17"
+        "detail": "最新資料日 2026-12-16，台北今日 2026-12-17"
       },
       {
         "id": "range",
         "ok": true,
-        "detail": "收盤 36102.06 落在合理範圍 1,000–200,000"
+        "detail": "收盤 36866.52 落在合理範圍 1,000–200,000"
       },
       {
         "id": "ascending_unique",
@@ -89,17 +89,17 @@
       {
         "id": "change_consistent",
         "ok": true,
-        "detail": "10 組相鄰交易日的漲跌點數全部吻合"
+        "detail": "11 組相鄰交易日的漲跌點數全部吻合"
       },
       {
         "id": "daily_move_sane",
         "ok": true,
-        "detail": "單日變動 -2.50%（上限 ±10%）"
+        "detail": "單日變動 2.12%（上限 ±10%）"
       },
       {
         "id": "cross_check",
         "ok": true,
-        "detail": "MI_INDEX 36102.06（-926.11） vs FMTQIK 36102.06（-926.11）"
+        "detail": "MI_INDEX 36866.52（764.46） vs FMTQIK 36866.52（764.46）"
       },
       {
         "id": "calendar",
@@ -113,24 +113,24 @@
       "name": "FMTQIK",
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/FMTQIK",
       "http_status": 200,
-      "bytes": 1514,
-      "sha256": "2eba7dc93ec45e0d5d8f6754945f925afdad88ac88834238efa67e9c45de17b7",
-      "fetched_at": "2026-12-17T04:13:59+08:00",
+      "bytes": 1651,
+      "sha256": "58baaf5da57f8cf10967593bd18f0c36fa60fcccbe4aa2ed631b1c23770f1c10",
+      "fetched_at": "2026-12-17T11:12:45+08:00",
       "attempt": 1,
-      "path": "raw/tw_taiex/2026-12-16/101328-FMTQIK.json",
-      "deduplicated": true,
+      "path": "raw/tw_taiex/2026-12-17/111245-FMTQIK.json",
+      "deduplicated": false,
       "fault_injected": false
     },
     {
       "name": "MI_INDEX",
       "url": "https://openapi.twse.com.tw/v1/exchangeReport/MI_INDEX",
       "http_status": 200,
-      "bytes": 47069,
-      "sha256": "3863b8bdda3177129648476bfbb912783fe354995c749b3929c83c3e8c902805",
-      "fetched_at": "2026-12-17T04:14:00+08:00",
+      "bytes": 46822,
+      "sha256": "3437f06cb60176a907f1b74fc7b3c9b04c9bfdf2a1d31e886bc047c0105b3d6c",
+      "fetched_at": "2026-12-17T11:12:47+08:00",
       "attempt": 1,
-      "path": "raw/tw_taiex/2026-12-16/101328-MI_INDEX.json",
-      "deduplicated": true,
+      "path": "raw/tw_taiex/2026-12-17/111245-MI_INDEX.json",
+      "deduplicated": false,
       "fault_injected": false
     },
     {
@@ -139,13 +139,13 @@
       "http_status": 200,
       "bytes": 4538,
       "sha256": "df6e0f8fac14030c1cd2d7fd49ee915f9365d49b9d833c588d121567d49c0281",
-      "fetched_at": "2026-12-17T04:14:00+08:00",
+      "fetched_at": "2026-12-17T11:12:48+08:00",
       "attempt": 1,
       "path": "raw/tw_taiex/2026-11-16/074903-holidaySchedule.json",
       "deduplicated": true,
       "fault_injected": false
     }
   ],
-  "history_points": 32,
+  "history_points": 33,
   "revisions": 0
 }
