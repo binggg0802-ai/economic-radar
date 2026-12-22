@@ -2,7 +2,7 @@
   "series": {
     "tw_taiex": {
       "consecutive_failures": 0,
-      "last_run_at": "2026-12-22T21:52:45+08:00",
+      "last_run_at": "2026-12-23T01:55:42+08:00",
       "last_result": "pending",
       "last_reason": "2026-12-22 已收盤，官方尚未公布收盤資料（最晚應於 2026-12-23 09:00 前取得）；目前顯示 2026-12-21 的收盤",
       "source_health": {
@@ -11,24 +11,24 @@
           "ok": true,
           "http_status": 200,
           "bytes": 2064,
-          "checked_at": "2026-12-22T21:52:45+08:00"
+          "checked_at": "2026-12-23T01:55:42+08:00"
         },
         "MI_INDEX": {
           "name": "MI_INDEX",
           "ok": true,
           "http_status": 200,
           "bytes": 46836,
-          "checked_at": "2026-12-22T21:52:45+08:00"
+          "checked_at": "2026-12-23T01:55:42+08:00"
         },
         "holidaySchedule": {
           "name": "holidaySchedule",
           "ok": true,
           "http_status": 200,
           "bytes": 4538,
-          "checked_at": "2026-12-22T21:52:45+08:00"
+          "checked_at": "2026-12-23T01:55:42+08:00"
         }
       },
-      "last_success_at": "2026-12-22T21:52:45+08:00",
+      "last_success_at": "2026-12-23T01:55:42+08:00",
       "current": {
         "period": "2026-12-21",
         "value": 39520.69,
@@ -48,7 +48,7 @@
           "status": "pending",
           "data_version": 28
         },
-        "at": "2026-12-22T21:52:45+08:00"
+        "at": "2026-12-23T01:55:42+08:00"
       },
       "alert": null,
       "last_failure_at": "2026-11-11T13:22:07+08:00",
@@ -58,6 +58,26 @@
     }
   },
   "recent_runs": [
+    {
+      "at": "2026-12-23T01:55:42+08:00",
+      "series": "tw_taiex",
+      "trigger": "schedule",
+      "fault": null,
+      "result": "pending",
+      "reason": "2026-12-22 已收盤，官方尚未公布收盤資料（最晚應於 2026-12-23 09:00 前取得）；目前顯示 2026-12-21 的收盤",
+      "before": {
+        "period": "2026-12-21",
+        "value": 39520.69,
+        "status": "pending",
+        "data_version": 28
+      },
+      "after": {
+        "period": "2026-12-21",
+        "value": 39520.69,
+        "status": "pending",
+        "data_version": 28
+      }
+    },
     {
       "at": "2026-12-22T21:52:45+08:00",
       "series": "tw_taiex",
@@ -1037,27 +1057,7 @@
         "status": "ok",
         "data_version": 19
       }
-    },
-    {
-      "at": "2026-12-09T08:04:45+08:00",
-      "series": "tw_taiex",
-      "trigger": "schedule",
-      "fault": null,
-      "result": "ok",
-      "reason": "下一個交易日 2026-12-09 尚未收盤，2026-12-08 即為最新收盤",
-      "before": {
-        "period": "2026-12-07",
-        "value": 38886.28,
-        "status": "pending",
-        "data_version": 18
-      },
-      "after": {
-        "period": "2026-12-08",
-        "value": 38976.81,
-        "status": "ok",
-        "data_version": 19
-      }
     }
   ],
-  "generated_at": "2026-12-22T21:52:47+08:00"
+  "generated_at": "2026-12-23T01:55:44+08:00"
 }
