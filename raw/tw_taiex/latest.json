@@ -1,13 +1,13 @@
 {
   "FMTQIK": {
-    "sha256": "0243e968bad3fe5411a12fe27b054b71baf41460df3feb8ad6ad3d72698ed50e",
-    "path": "raw/tw_taiex/2026-12-24/111144-FMTQIK.json",
-    "saved_at": "2026-12-24T11:11:44+08:00"
+    "sha256": "d2e78c1bc5a9ad70aa9465383b5f1a7d58faed4958ccfc37f4d96b59cc058796",
+    "path": "raw/tw_taiex/2026-12-25/110059-FMTQIK.json",
+    "saved_at": "2026-12-25T11:00:59+08:00"
   },
   "MI_INDEX": {
-    "sha256": "31f84d389137ff055759af6fbb4cf5a3be3d35323d8b7939b4fadd1641faaaa4",
-    "path": "raw/tw_taiex/2026-12-24/111144-MI_INDEX.json",
-    "saved_at": "2026-12-24T11:11:44+08:00"
+    "sha256": "8a91759d86f29eede968d2b2f3e8c4cb56ac8db7f482ebc04fa32b17deca69fd",
+    "path": "raw/tw_taiex/2026-12-25/110059-MI_INDEX.json",
+    "saved_at": "2026-12-25T11:00:59+08:00"
   },
   "holidaySchedule": {
     "sha256": "df6e0f8fac14030c1cd2d7fd49ee915f9365d49b9d833c588d121567d49c0281",
