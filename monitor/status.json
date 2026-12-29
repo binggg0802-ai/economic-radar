@@ -2,38 +2,38 @@
   "series": {
     "tw_taiex": {
       "consecutive_failures": 0,
-      "last_run_at": "2026-12-29T05:27:09+08:00",
-      "last_result": "stale",
-      "last_reason": "2026-12-25 的收盤應於 2026-12-28 09:00 前取得，至今仍只有 2026-12-24 的資料",
+      "last_run_at": "2026-12-29T12:38:01+08:00",
+      "last_result": "ok",
+      "last_reason": "下一個交易日 2026-12-29 尚未收盤，2026-12-28 即為最新收盤",
       "source_health": {
         "FMTQIK": {
           "name": "FMTQIK",
           "ok": true,
           "http_status": 200,
-          "bytes": 2476,
-          "checked_at": "2026-12-29T05:27:09+08:00"
+          "bytes": 2613,
+          "checked_at": "2026-12-29T12:38:01+08:00"
         },
         "MI_INDEX": {
           "name": "MI_INDEX",
           "ok": true,
           "http_status": 200,
-          "bytes": 46765,
-          "checked_at": "2026-12-29T05:27:09+08:00"
+          "bytes": 46883,
+          "checked_at": "2026-12-29T12:38:01+08:00"
         },
         "holidaySchedule": {
           "name": "holidaySchedule",
           "ok": true,
           "http_status": 200,
           "bytes": 4538,
-          "checked_at": "2026-12-29T05:27:09+08:00"
+          "checked_at": "2026-12-29T12:38:01+08:00"
         }
       },
-      "last_success_at": "2026-12-29T05:27:09+08:00",
+      "last_success_at": "2026-12-29T12:38:01+08:00",
       "current": {
-        "period": "2026-12-24",
-        "value": 38040.02,
-        "status": "stale",
-        "data_version": 31
+        "period": "2026-12-28",
+        "value": 37870.34,
+        "status": "ok",
+        "data_version": 32
       },
       "last_change": {
         "before": {
@@ -43,21 +43,41 @@
           "data_version": 31
         },
         "after": {
-          "period": "2026-12-24",
-          "value": 38040.02,
-          "status": "stale",
-          "data_version": 31
+          "period": "2026-12-28",
+          "value": 37870.34,
+          "status": "ok",
+          "data_version": 32
         },
-        "at": "2026-12-29T05:27:09+08:00"
+        "at": "2026-12-29T12:38:01+08:00"
       },
-      "alert": "資料逾期：超過應取得期限仍無新收盤",
+      "alert": null,
       "last_failure_at": "2026-11-11T13:22:07+08:00",
       "last_failure_reason": "官方回應格式不符，已停止更新：FMTQIK 第 1 筆欄位格式不符：{\"Date\":\"1151102\",\"TradeVolume\":\"10422514115\",\"TradeValue\":\"799687507911\",\"Transaction\":\"4104242\",\"IndexValue\":\"44920.14\",\"Change\":\"-291.69\"}",
-      "alert_changed": false,
-      "alert_since": "2026-12-28T10:48:05+08:00"
+      "alert_changed": true,
+      "alert_since": null
     }
   },
   "recent_runs": [
+    {
+      "at": "2026-12-29T12:38:01+08:00",
+      "series": "tw_taiex",
+      "trigger": "schedule",
+      "fault": null,
+      "result": "ok",
+      "reason": "下一個交易日 2026-12-29 尚未收盤，2026-12-28 即為最新收盤",
+      "before": {
+        "period": "2026-12-24",
+        "value": 38040.02,
+        "status": "stale",
+        "data_version": 31
+      },
+      "after": {
+        "period": "2026-12-28",
+        "value": 37870.34,
+        "status": "ok",
+        "data_version": 32
+      }
+    },
     {
       "at": "2026-12-29T05:27:09+08:00",
       "series": "tw_taiex",
@@ -1037,27 +1057,7 @@
         "status": "ok",
         "data_version": 22
       }
-    },
-    {
-      "at": "2026-12-12T16:55:35+08:00",
-      "series": "tw_taiex",
-      "trigger": "schedule",
-      "fault": null,
-      "result": "skipped",
-      "reason": "無新的交易日收盤待取得（下一個交易日 2026-12-14 尚未收盤，2026-12-11 即為最新收盤）",
-      "before": {
-        "period": "2026-12-11",
-        "value": 36814.39,
-        "status": "ok",
-        "data_version": 22
-      },
-      "after": {
-        "period": "2026-12-11",
-        "value": 36814.39,
-        "status": "ok",
-        "data_version": 22
-      }
     }
   ],
-  "generated_at": "2026-12-29T05:27:10+08:00"
+  "generated_at": "2026-12-29T12:38:02+08:00"
 }
